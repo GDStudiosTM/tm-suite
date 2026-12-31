@@ -1,0 +1,48 @@
+name: Błąd / Bug
+description: Coś nie działa tak, jak powinno / Something doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Zgłoszenie jest publiczne. Nie wpisuj haseł ani adresów, a na zrzutach zasłoń prywatne rzeczy. / This report is public. Don't enter passwords or addresses, and cover private things on screenshots."
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program
+      options:
+        - TMExplorer
+        - TMTimer
+        - TMFiler
+        - TMVizualizer
+        - TMScreen
+        - TMPlayer
+        - TMOptymalizer
+        - Full Visual Display
+        - Full File Up
+        - Instalator / Installer
+    validations:
+      required: true
+  - type: input
+    id: wersja
+    attributes:
+      label: Wersja programu / Program version
+      description: Numer jest obok nazwy w oknie programu / The number is next to the name in the program window
+      placeholder: "8.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options:
+        - Windows 11
+        - Windows 10
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co się stało? / What happened?
+      description: Co kliknięto po kolei, co się pokazało i co powinno się stać / What was clicked step by step, what appeared and what should have happened
+    validations:
+      required: true

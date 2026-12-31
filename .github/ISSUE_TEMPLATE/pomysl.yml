@@ -1,0 +1,27 @@
+name: Pomysł / Idea
+description: Czego brakuje w programach / What the programs are missing
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program
+      options:
+        - TMExplorer
+        - TMTimer
+        - TMFiler
+        - TMVizualizer
+        - TMScreen
+        - TMPlayer
+        - TMOptymalizer
+        - Full Visual Display
+        - Full File Up
+    validations:
+      required: true
+  - type: textarea
+    id: opis
+    attributes:
+      label: Co by się przydało? / What would be useful?
+      description: Napisz, w jakiej sytuacji tego brakuje / Say in what situation you miss it
+    validations:
+      required: true

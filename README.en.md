@@ -4,7 +4,7 @@
 
 Seven free programs for Windows 10 and 11: files, work time, recordings, videos, the desktop and cleaning up the PC. You download TMExplorer and install the others from its window, only the ones you want.
 
-**[Download TMExplorer](https://github.com/GDStudiosTM/tm-suite/releases/latest/download/TMExplorer-instalator.exe)** (19 MB, version 8.6 beta)
+**[Download TMExplorer](https://github.com/GDStudiosTM/tm-suite/releases/latest/download/TMExplorer-instalator.exe)** (19 MB, version 8.7 beta)
 
 ![The program library in TMExplorer](obrazy/biblioteka-en.png)
 
@@ -43,7 +43,7 @@ Every release has a `SHA256.txt` file. To see the checksum of your file, type th
 Get-FileHash .\TMExplorer-instalator.exe
 ```
 
-If it differs from the one in the release, don't run the file. TMExplorer checks updates by itself: it accepts only packages signed by the author.
+If it differs from the one in the release, don't run the file. TMExplorer updates itself, and you update the other programs in “Installed”. It accepts only packages signed by the author.
 
 ## Reports
 
@@ -55,4 +55,4 @@ The code is closed, so it isn't in this project. You can use the programs for fr
 
 A large part of the code is made with the help of AI. What the programs do is decided by a person.
 
-© 2026 GDStudio™. The ™ sign next to the names of programs and plug-ins means that GDStudio uses them as trade marks; they are not registered. Windows and Excel are trademarks of Microsoft.
+© 2026 GDStudios™. The ™ sign next to the names of programs and plug-ins means that GDStudios uses them as trade marks; they are not registered. Windows and Excel are trademarks of Microsoft.

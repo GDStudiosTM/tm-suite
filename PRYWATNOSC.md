@@ -6,7 +6,7 @@ Obowiązuje od: 31 grudnia 2026 · TMExplorer, TMTimer, TMFiler, TMVizualizer, T
 
 ## 1. Kto odpowiada za programy
 
-Seria TM to projekt jednej osoby, publikowany bezpłatnie pod nazwą GDStudio™. „Autor” w tym tekście to twórca GDStudio. Kontakt: [zakładka Issues](https://github.com/GDStudiosTM/tm-suite/issues).
+Seria TM to projekt jednej osoby, publikowany bezpłatnie pod nazwą GDStudios™. „Autor” w tym tekście to twórca GDStudios. Kontakt: gdstudiotm@gmail.com.
 
 ## 2. Co programy zapisują na Twoim komputerze
 - Ustawienia i dane programów w folderze `%APPDATA%\TMT` (np. wygląd, paski, skróty, teksty pod ręką, pobrane kolory, historia powiadomień, lista programów do uruchamiania).
@@ -23,7 +23,7 @@ Seria TM to projekt jednej osoby, publikowany bezpłatnie pod nazwą GDStudio™
 ## 3. Kiedy dane wychodzą z komputera
 
 Dane trafiają prosto z Twojego komputera do danej usługi, nie do autora, i obowiązuje jej polityka prywatności. Każda usługa, z którą łączy się komputer, widzi adres IP Twojego połączenia – tak działa cały internet.
-- **Aktualizacje (TMExplorer)** – co kilka godzin TMExplorer sprawdza, czy jest nowa wersja, i pobiera ją z miejsca, w którym autor ją udostępnia: z GitHuba albo z Dysku Google. Wysyła przy tym tylko numer swojej wersji, bez żadnego identyfikatora i bez informacji o Tobie. Sprawdzanie wyłączysz w TMExplorer → Aktualizacje.
+- **Aktualizacje (TMExplorer)** – po włączeniu i co kilka godzin TMExplorer sprawdza, czy jest nowa wersja, i pobiera ją z miejsca, w którym autor ją udostępnia: z GitHuba albo z Dysku Google. Siebie aktualizuje sam, pozostałe programy – gdy klikniesz „Aktualizuj”. Wysyła przy tym tylko numer swojej wersji, bez żadnego identyfikatora i bez informacji o Tobie. Wyłączysz to w TMExplorer → Aktualizacje.
 - **Pogoda (TMVizualizer)** – nazwa miejscowości albo jej współrzędne trafiają do Open-Meteo. [Warunki Open-Meteo](https://open-meteo.com/en/terms).
 - **Tłumacz (TMExplorer, gdy dodasz klucz DeepL)** – zaznaczony tekst trafia do DeepL. [Polityka prywatności DeepL](https://www.deepl.com/privacy).
 - **ffmpeg (TMScreen, TMFiler)** – gdy klikniesz „Zainstaluj ffmpeg”, Menedżer pakietów Windows (winget) pobiera go z oficjalnej paczki. Zrzuty i klipy TMScreen nie są wysyłane do internetu.

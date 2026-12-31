@@ -6,7 +6,7 @@ Effective from: 31 December 2026 · TMExplorer, TMTimer, TMFiler, TMVizualizer, 
 
 ## 1. Who is responsible for the programs
 
-TM Suite is a project of one person, published free of charge under the name GDStudio™. “The author” in this text means the creator of GDStudio. Contact: [the Issues tab](https://github.com/GDStudiosTM/tm-suite/issues).
+TM Suite is a project of one person, published free of charge under the name GDStudios™. “The author” in this text means the creator of GDStudios. Contact: gdstudiotm@gmail.com.
 
 ## 2. What the programs save on your computer
 - Program settings and data in the `%APPDATA%\TMT` folder (e.g. look, bars, shortcuts, text snippets, picked colors, notification history, the list of programs to start).
@@ -23,7 +23,7 @@ TM Suite is a project of one person, published free of charge under the name GDS
 ## 3. When data leaves your computer
 
 The data goes straight from your computer to the given service, not to the author, and that service's privacy policy applies. Every service your computer connects to sees the IP address of your connection – that is how the internet works.
-- **Updates (TMExplorer)** – every few hours TMExplorer checks whether there is a new version and downloads it from the place where the author shares it: GitHub or Google Drive. It sends only its own version number, with no identifier and no information about you. You can turn the check off in TMExplorer → Updates.
+- **Updates (TMExplorer)** – after starting and every few hours TMExplorer checks whether there is a new version and downloads it from the place where the author shares it: GitHub or Google Drive. It updates itself on its own, and the other programs when you click “Update”. It sends only its own version number, with no identifier and no information about you. You can turn this off in TMExplorer → Updates.
 - **Weather (TMVizualizer)** – the town name or its coordinates go to Open-Meteo. [Open-Meteo terms](https://open-meteo.com/en/terms).
 - **Translator (TMExplorer, when you add a DeepL key)** – the selected text goes to DeepL. [DeepL privacy policy](https://www.deepl.com/privacy).
 - **ffmpeg (TMScreen, TMFiler)** – when you click “Install ffmpeg”, the Windows Package Manager (winget) downloads it from the official package. TMScreen screenshots and clips are not sent to the internet.

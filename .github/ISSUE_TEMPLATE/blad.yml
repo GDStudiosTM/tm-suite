@@ -27,7 +27,7 @@ body:
     attributes:
       label: Wersja programu / Program version
       description: Numer jest obok nazwy w oknie programu / The number is next to the name in the program window
-      placeholder: "8.6"
+      placeholder: "9.0"
     validations:
       required: true
   - type: dropdown

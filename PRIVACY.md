@@ -6,7 +6,7 @@ Effective from: 1 January 2027 · TMExplorer, TMTimer, TMFiler, TMVizualizer, TM
 
 ## 1. Who is responsible for the programs
 
-TM Suite is a project of one person, published free of charge under the name Good Production Studio™. “The author” in this text means the creator of Good Production Studio. Contact: gdstudiotm@gmail.com.
+TM Suite is a project of one person, published free of charge under the name Good Production Studios™. “The author” in this text means the creator of Good Production Studios™. Contact: gdstudiotm@gmail.com.
 
 ## 2. What the programs save on your computer
 - Program settings and data in the `%APPDATA%\TMT` folder (e.g. look, bars, shortcuts, text snippets, picked colors, notification history, the list of programs to start).

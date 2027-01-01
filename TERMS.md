@@ -6,7 +6,7 @@ Effective from: 1 January 2027
 
 ## 1. What TM Suite is
 
-A set of programs for Windows (TMExplorer – the main program – plus TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen and TMPlayer) made by one author under the name Good Production Studio™. Shared free of charge. The other programs work only together with TMExplorer, and you install only the ones you choose.
+A set of programs for Windows (TMExplorer – the main program – plus TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen and TMPlayer) made by one author under the name Good Production Studios™. Shared free of charge. The other programs work only together with TMExplorer, and you install only the ones you choose.
 
 A beta version is a version to try out: it is tested before release, but it may still have bugs, and features may change.
 
@@ -38,7 +38,7 @@ Some features change system settings – e.g. the power plan, light and dark mod
 
 Features that use GitHub, DeepL and Open-Meteo are also subject to those services' terms. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0 license). You get the DeepL key on the DeepL website. The programs use ready-made components under their own licenses (incl. Python, pywebview, pystray, Pillow, openpyxl, psutil, the Poppins font) – the full texts are in the “licencje” folder in the program directory. FFmpeg (optional – for videos in TMFiler and clips in TMScreen) and mpv (optional – the TMPlayer engine) are installed by the Windows Package Manager (winget) and have their own license (GPL).
 
-TMExplorer™, TMTimer™, TMFiler™, TMVizualizer™, TMOptymalizer™, TMScreen™, TMPlayer™, Full Visual Display™ and Full File Up™ are the names under which Good Production Studio™ publishes its programs. The ™ sign means we use them as trade marks; they are not registered with a patent office.
+TMExplorer™, TMTimer™, TMFiler™, TMVizualizer™, TMOptymalizer™, TMScreen™, TMPlayer™, Full Visual Display™ and Full File Up™ are the names under which Good Production Studios™ publishes its programs. The ™ sign means we use them as trade marks; they are not registered with a patent office.
 
 Windows, Microsoft Edge and Excel are trademarks of Microsoft. The names of other programs and games belong to their owners. TM Suite is not affiliated with or endorsed by them.
 

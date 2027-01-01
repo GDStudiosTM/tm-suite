@@ -57,4 +57,4 @@ Kod programów jest zamknięty, dlatego nie ma go w tym projekcie. Używać moż
 
 Duża część kodu powstaje z pomocą AI. O tym, co programy robią, decyduje człowiek.
 
-© 2026–2027 Good Production Studio™. Znak ™ przy nazwach programów i wtyczek mówi, że Good Production Studio używa ich jako znaków towarowych; nie są to znaki zarejestrowane. Windows i Excel to znaki towarowe Microsoftu.
+© 2026–2027 Good Production Studios™. Znak ™ przy nazwach programów i wtyczek mówi, że Good Production Studios™ używa ich jako znaków towarowych; nie są to znaki zarejestrowane. Windows i Excel to znaki towarowe Microsoftu.

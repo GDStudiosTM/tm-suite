@@ -6,7 +6,7 @@ Obowiązuje od: 1 stycznia 2027 · TMExplorer, TMTimer, TMFiler, TMVizualizer, T
 
 ## 1. Kto odpowiada za programy
 
-Seria TM to projekt jednej osoby, publikowany bezpłatnie pod nazwą Good Production Studio™. „Autor” w tym tekście to twórca Good Production Studio. Kontakt: gdstudiotm@gmail.com.
+Seria TM to projekt jednej osoby, publikowany bezpłatnie pod nazwą Good Production Studios™. „Autor” w tym tekście to twórca Good Production Studios™. Kontakt: gdstudiotm@gmail.com.
 
 ## 2. Co programy zapisują na Twoim komputerze
 - Ustawienia i dane programów w folderze `%APPDATA%\TMT` (np. wygląd, paski, skróty, teksty pod ręką, pobrane kolory, historia powiadomień, lista programów do uruchamiania).

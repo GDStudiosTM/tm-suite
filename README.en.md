@@ -57,4 +57,4 @@ The code is closed, so it isn't in this project. You can use the programs for fr
 
 A large part of the code is made with the help of AI. What the programs do is decided by a person.
 
-© 2026–2027 Good Production Studio™. The ™ sign next to the names of programs and plug-ins means that Good Production Studio uses them as trade marks; they are not registered. Windows and Excel are trademarks of Microsoft.
+© 2026–2027 Good Production Studios™. The ™ sign next to the names of programs and plug-ins means that Good Production Studios™ uses them as trade marks; they are not registered. Windows and Excel are trademarks of Microsoft.

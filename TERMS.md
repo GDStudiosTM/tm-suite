@@ -1,12 +1,12 @@
 # TM Suite terms of use
 
-Effective from: 31 December 2026
+Effective from: 1 January 2027
 
 **In short:** you can use the programs for free. They are made by one person with the help of AI and are still in beta – bugs can happen, so keep backups of important files. Features that change Windows settings can be undone.
 
 ## 1. What TM Suite is
 
-A set of programs for Windows (TMExplorer – the main program – plus TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen and TMPlayer) made by one author under the name GDStudios™. Shared free of charge. The other programs work only together with TMExplorer, and you install only the ones you choose.
+A set of programs for Windows (TMExplorer – the main program – plus TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen and TMPlayer) made by one author under the name Good Production Studio™. Shared free of charge. The other programs work only together with TMExplorer, and you install only the ones you choose.
 
 A beta version is a version to try out: it is tested before release, but it may still have bugs, and features may change.
 
@@ -36,9 +36,9 @@ Some features change system settings – e.g. the power plan, light and dark mod
 
 ## 5. Other companies' services and components
 
-Features that use GitHub, Google Drive, DeepL and Open-Meteo are also subject to those services' terms. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0 license). You get the DeepL key on the DeepL website. The programs use ready-made components under their own licenses (incl. Python, pywebview, pystray, Pillow, openpyxl, psutil, the Poppins font) – the full texts are in the “licencje” folder in the program directory. FFmpeg (optional – for videos in TMFiler and clips in TMScreen) and mpv (optional – the TMPlayer engine) are installed by the Windows Package Manager (winget) and have their own license (GPL).
+Features that use GitHub, DeepL and Open-Meteo are also subject to those services' terms. Weather data comes from [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0 license). You get the DeepL key on the DeepL website. The programs use ready-made components under their own licenses (incl. Python, pywebview, pystray, Pillow, openpyxl, psutil, the Poppins font) – the full texts are in the “licencje” folder in the program directory. FFmpeg (optional – for videos in TMFiler and clips in TMScreen) and mpv (optional – the TMPlayer engine) are installed by the Windows Package Manager (winget) and have their own license (GPL).
 
-TMExplorer™, TMTimer™, TMFiler™, TMVizualizer™, TMOptymalizer™, TMScreen™, TMPlayer™, Full Visual Display™ and Full File Up™ are the names under which GDStudios™ publishes its programs. The ™ sign means we use them as trade marks; they are not registered with a patent office.
+TMExplorer™, TMTimer™, TMFiler™, TMVizualizer™, TMOptymalizer™, TMScreen™, TMPlayer™, Full Visual Display™ and Full File Up™ are the names under which Good Production Studio™ publishes its programs. The ™ sign means we use them as trade marks; they are not registered with a patent office.
 
 Windows, Microsoft Edge and Excel are trademarks of Microsoft. The names of other programs and games belong to their owners. TM Suite is not affiliated with or endorsed by them.
 
@@ -48,7 +48,7 @@ Uninstalling does not delete work time files, notes or settings. They disappear 
 
 ## 6. Updates and file check
 
-Updates come through TMExplorer. TMExplorer updates itself (you can turn this off in Updates), and you update the other programs when you want. Before installing, the program checks the author's signature and the checksum, and keeps a copy of the previous version. When checking for updates, TMExplorer also compares the files of the installed programs with the official version. If a file has been changed, it shows a warning, and “Fix” restores the original.
+Updates come through TMExplorer, from the official releases on GitHub. The programs and plug-ins only run in their newest version: when there is a newer one, it is installed before the program opens. Without internet, the version you have keeps working. Before installing, the program checks the author's signature and the checksum, and keeps a copy of the previous version. When checking for updates, TMExplorer also compares the files of the installed programs with the official version. If a file has been changed, it shows a warning, and “Fix” restores the original.
 
 ## 7. Privacy
 

@@ -1,12 +1,12 @@
 # Warunki korzystania z Serii TM
 
-Obowiązują od: 31 grudnia 2026
+Obowiązują od: 1 stycznia 2027
 
 **W skrócie:** możesz korzystać z programów za darmo. Tworzy je jedna osoba z pomocą AI, a programy są jeszcze w wersji beta – mogą się zdarzyć błędy, więc rób kopie ważnych plików. Funkcje, które zmieniają ustawienia Windows, da się cofnąć.
 
 ## 1. Czym jest Seria TM
 
-Zestaw programów dla Windows (TMExplorer – program główny – oraz TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen i TMPlayer) tworzony przez jednego autora pod nazwą GDStudios™. Udostępniany nieodpłatnie. Pozostałe programy działają tylko razem z TMExplorerem i instalujesz tylko te, które wybierzesz.
+Zestaw programów dla Windows (TMExplorer – program główny – oraz TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen i TMPlayer) tworzony przez jednego autora pod nazwą Good Production Studio™. Udostępniany nieodpłatnie. Pozostałe programy działają tylko razem z TMExplorerem i instalujesz tylko te, które wybierzesz.
 
 Wersja beta to wersja do wypróbowania: jest sprawdzana przed wydaniem, ale może jeszcze mieć błędy, a funkcje mogą się zmieniać.
 
@@ -36,9 +36,9 @@ Niektóre funkcje zmieniają ustawienia systemu – np. plan zasilania, tryb jas
 
 ## 5. Usługi innych firm i składniki
 
-Funkcje korzystające z GitHuba, Dysku Google, DeepL i Open-Meteo podlegają też warunkom tych usług. Dane pogodowe pochodzą z [Open-Meteo.com](https://open-meteo.com/) (licencja CC BY 4.0). Klucz do DeepL zakładasz na stronie DeepL. Programy korzystają z gotowych składników na własnych licencjach (m.in. Python, pywebview, pystray, Pillow, openpyxl, psutil, czcionka Poppins) – pełne teksty są w folderze „licencje” w katalogu programu. FFmpeg (opcjonalny – do filmów w TMFilerze i klipów w TMScreen) instaluje Menedżer pakietów Windows (winget) i ma własną licencję (GPL). Tak samo instalowany jest mpv (opcjonalny – silnik TMPlayera, licencja GPL).
+Funkcje korzystające z GitHuba, DeepL i Open-Meteo podlegają też warunkom tych usług. Dane pogodowe pochodzą z [Open-Meteo.com](https://open-meteo.com/) (licencja CC BY 4.0). Klucz do DeepL zakładasz na stronie DeepL. Programy korzystają z gotowych składników na własnych licencjach (m.in. Python, pywebview, pystray, Pillow, openpyxl, psutil, czcionka Poppins) – pełne teksty są w folderze „licencje” w katalogu programu. FFmpeg (opcjonalny – do filmów w TMFilerze i klipów w TMScreen) instaluje Menedżer pakietów Windows (winget) i ma własną licencję (GPL). Tak samo instalowany jest mpv (opcjonalny – silnik TMPlayera, licencja GPL).
 
-TMExplorer™, TMTimer™, TMFiler™, TMVizualizer™, TMOptymalizer™, TMScreen™, TMPlayer™, Full Visual Display™ i Full File Up™ to oznaczenia, pod którymi GDStudios™ publikuje swoje programy. Znak ™ mówi, że używamy ich jako znaków towarowych; nie są to znaki zarejestrowane w urzędzie patentowym.
+TMExplorer™, TMTimer™, TMFiler™, TMVizualizer™, TMOptymalizer™, TMScreen™, TMPlayer™, Full Visual Display™ i Full File Up™ to oznaczenia, pod którymi Good Production Studio™ publikuje swoje programy. Znak ™ mówi, że używamy ich jako znaków towarowych; nie są to znaki zarejestrowane w urzędzie patentowym.
 
 Windows, Microsoft Edge i Excel to znaki towarowe Microsoftu. Nazwy innych programów i gier należą do ich właścicieli. Seria TM nie jest z nimi powiązana ani przez nich polecana.
 
@@ -48,7 +48,7 @@ Odinstalowanie (Ustawienia Windows → Aplikacje) nie usuwa plików czasu pracy,
 
 ## 6. Aktualizacje i sprawdzanie plików
 
-Aktualizacje przychodzą przez TMExplorer. TMExplorer aktualizuje się sam (wyłączysz to w dziale Aktualizacje), a pozostałe programy aktualizujesz, kiedy chcesz. Program przed instalacją sprawdza podpis autora i sumę kontrolną, i zostawia kopię poprzedniej wersji. Przy sprawdzaniu aktualizacji TMExplorer porównuje też pliki zainstalowanych programów z oficjalną wersją. Gdy plik został zmieniony, pokazuje ostrzeżenie, a „Napraw” przywraca oryginał.
+Aktualizacje przychodzą przez TMExplorer, z oficjalnych wydań na GitHubie. Programy i wtyczki działają tylko w najnowszej wersji: gdy jest nowsza, instaluje się przed uruchomieniem programu. Bez internetu działa wersja, którą masz. Program przed instalacją sprawdza podpis autora i sumę kontrolną, i zostawia kopię poprzedniej wersji. Przy sprawdzaniu aktualizacji TMExplorer porównuje też pliki zainstalowanych programów z oficjalną wersją. Gdy plik został zmieniony, pokazuje ostrzeżenie, a „Napraw” przywraca oryginał.
 
 ## 7. Prywatność
 

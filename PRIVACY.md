@@ -1,16 +1,16 @@
 # TM Suite privacy policy
 
-Effective from: 31 December 2026 · TMExplorer, TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen, TMPlayer, Full Visual Display, Full File Up
+Effective from: 1 January 2027 · TMExplorer, TMTimer, TMFiler, TMVizualizer, TMOptymalizer, TMScreen, TMPlayer, Full Visual Display, Full File Up
 
-**In short:** the TM Suite programs run on your computer. The author runs no server and does not collect, receive or sell your data. The programs have no ads, analytics or “telemetry”. They connect to the internet to check for updates (one switch turns this off) and when you use a feature that needs it (listed in point 3).
+**In short:** the TM Suite programs run on your computer. The author runs no server and does not collect, receive or sell your data. The programs have no ads, analytics or “telemetry”. They connect to the internet to check for updates and when you use a feature that needs it (listed in point 3).
 
 ## 1. Who is responsible for the programs
 
-TM Suite is a project of one person, published free of charge under the name GDStudios™. “The author” in this text means the creator of GDStudios. Contact: gdstudiotm@gmail.com.
+TM Suite is a project of one person, published free of charge under the name Good Production Studio™. “The author” in this text means the creator of Good Production Studio. Contact: gdstudiotm@gmail.com.
 
 ## 2. What the programs save on your computer
 - Program settings and data in the `%APPDATA%\TMT` folder (e.g. look, bars, shortcuts, text snippets, picked colors, notification history, the list of programs to start).
-- TMTimer: work time in Excel files – in the folder you choose in TMTimer (e.g. on Google Drive if you have it on your computer; the files are then moved by your Google Drive app, not by TM Suite) or on this computer. Notes are plain .txt files (by default Documents\TMT Notatnik). Clipboard history stays only on this computer – you can turn it off or clear it.
+- TMTimer: work time in Excel files – in the folder you choose in TMTimer (e.g. on Google Drive if you have it on your computer; the files are then moved by your Google Drive app, not by TM Suite) or on this computer. Notes are plain .txt files (by default Documents\TMT Notatnik). Clipboard history stays only on this computer, encrypted by Windows (DPAPI) – you can turn it off or clear it.
 - TMFiler: names and text of files in the folders you choose for fast search (`%APPDATA%\TMT\TMFiler`). The “Save as” window reads the address of the site a downloaded file came from (Windows saves it) to suggest a folder. It also remembers whether the “First steps” card on the Start page was closed.
 - TMOptymalizer: the results of the last computer check and the Windows settings you changed (so they can be restored). It only shows the list of programs, processes and big files – it saves nothing from it. Autopilot and the automatic Game mode keep a short log of what they did (e.g. the name of the detected game and the changed setting) – the last 80 entries, only on this PC.
 - TMScreen: screenshots and clips in the Pictures\TMScreen and Videos\TMScreen folders (or the ones you choose), the library list with the name of the game or program a screenshot came from, and thumbnails. When background recording is on, the last minutes of the picture and computer sound are kept in the temporary folder `%LOCALAPPDATA%\TMT\tmscreen_bufor` and are constantly overwritten – a clip is created only when you save it. The microphone and camera are recorded only when you turn them on in TMScreen (the microphone goes on a separate audio track), and a whole-session recording is made only after you click “Record”. Recording works only while TMScreen is running, and you can turn it off in its settings. The “Game time” page only reads TMTimer files on this PC. “Share” → “Windows” opens the Windows share window – the file is sent only by the app you pick there.
@@ -23,7 +23,7 @@ TM Suite is a project of one person, published free of charge under the name GDS
 ## 3. When data leaves your computer
 
 The data goes straight from your computer to the given service, not to the author, and that service's privacy policy applies. Every service your computer connects to sees the IP address of your connection – that is how the internet works.
-- **Updates (TMExplorer)** – after starting and every few hours TMExplorer checks whether there is a new version and downloads it from the place where the author shares it: GitHub or Google Drive. It updates itself on its own, and the other programs when you click “Update”. It sends only its own version number, with no identifier and no information about you. You can turn this off in TMExplorer → Updates.
+- **Updates (TMExplorer)** – after starting and every hour TMExplorer checks whether there is a new version and downloads it from the official releases on GitHub. The programs and plug-ins only run in their newest version, so this check can't be turned off. It sends only its own version number, with no identifier and no information about you. Like any server, GitHub sees the IP address the download comes from. Without internet, the programs keep working in the version you have.
 - **Weather (TMVizualizer)** – the town name or its coordinates go to Open-Meteo. [Open-Meteo terms](https://open-meteo.com/en/terms).
 - **Translator (TMExplorer, when you add a DeepL key)** – the selected text goes to DeepL. [DeepL privacy policy](https://www.deepl.com/privacy).
 - **ffmpeg (TMScreen, TMFiler)** – when you click “Install ffmpeg”, the Windows Package Manager (winget) downloads it from the official package. TMScreen screenshots and clips are not sent to the internet.
@@ -43,7 +43,7 @@ The author has none of your data from the programs, so there is nothing to share
 
 ## 6. Website
 
-The TM Suite website has no cookies, ads or analytics. It only remembers the language and the light or dark look in your browser. The company whose servers host the site and the downloads (GitHub) stores visitors' IP addresses for security reasons – see the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+The TM Suite website has no cookies, ads or analytics. It only remembers the language and the light or dark look in your browser. The companies whose servers host the site (Netlify) and the downloads (GitHub) store visitors' IP addresses for security reasons – see the [Netlify privacy statement](https://www.netlify.com/privacy/) and the [GitHub privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 ## 7. Children
 

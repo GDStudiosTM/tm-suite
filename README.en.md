@@ -4,7 +4,7 @@
 
 Seven free programs for Windows 10 and 11: files, work time, recordings, videos, the desktop and cleaning up the PC. You download TMExplorer and install the others from its window, only the ones you want.
 
-**[Download TMExplorer](https://github.com/GDStudiosTM/tm-suite/releases/latest/download/TMExplorer-instalator.exe)** (19 MB, version 8.7 beta)
+**[Download TMExplorer](https://github.com/GDStudiosTM/tm-suite/releases/latest/download/TMExplorer-instalator.exe)** (19 MB, version 9.0 BETA) · [TM Suite website](https://tmseries.netlify.app)
 
 ![The program library in TMExplorer](obrazy/biblioteka-en.png)
 
@@ -43,9 +43,11 @@ Every release has a `SHA256.txt` file. To see the checksum of your file, type th
 Get-FileHash .\TMExplorer-instalator.exe
 ```
 
-If it differs from the one in the release, don't run the file. TMExplorer updates itself, and you update the other programs in “Installed”. It accepts only packages signed by the author.
+If it differs from the one in the release, don't run the file. TMExplorer downloads new versions from here by itself and installs them before a program opens. It accepts only packages signed by the author.
 
-## Reports
+## This is a BETA
+
+9.0 is the first version for everyone. The programs are tested, but on another computer a mistake we don't know yet may show up. Keep copies of important files.
 
 Describe a bug or an idea in [Issues](https://github.com/GDStudiosTM/tm-suite/issues/new/choose). Say which program, which version and what happened. Cover anything private before you add a screenshot.
 
@@ -55,4 +57,4 @@ The code is closed, so it isn't in this project. You can use the programs for fr
 
 A large part of the code is made with the help of AI. What the programs do is decided by a person.
 
-© 2026 GDStudios™. The ™ sign next to the names of programs and plug-ins means that GDStudios uses them as trade marks; they are not registered. Windows and Excel are trademarks of Microsoft.
+© 2026–2027 Good Production Studio™. The ™ sign next to the names of programs and plug-ins means that Good Production Studio uses them as trade marks; they are not registered. Windows and Excel are trademarks of Microsoft.

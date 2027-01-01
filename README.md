@@ -4,7 +4,7 @@
 
 Siedem darmowych programów do Windows 10 i 11: pliki, czas pracy, nagrania, filmy, pulpit i porządki w komputerze. Pobierasz TMExplorer, a pozostałe instalujesz z jego okna, tylko te, których chcesz.
 
-**[Pobierz TMExplorer](https://github.com/GDStudiosTM/tm-suite/releases/latest/download/TMExplorer-instalator.exe)** (19 MB, wersja 8.7 beta)
+**[Pobierz TMExplorer](https://github.com/GDStudiosTM/tm-suite/releases/latest/download/TMExplorer-instalator.exe)** (19 MB, wersja 9.0 BETA) · [Strona Serii TM](https://tmseries.netlify.app)
 
 ![Biblioteka programów w TMExplorerze](obrazy/biblioteka-pl.png)
 
@@ -43,9 +43,11 @@ Przy każdym wydaniu jest plik `SHA256.txt`. Sumę swojego pliku zobaczysz po wp
 Get-FileHash .\TMExplorer-instalator.exe
 ```
 
-Jeśli różni się od tej z wydania, nie uruchamiaj pliku. TMExplorer aktualizuje się sam, a pozostałe programy aktualizujesz w dziale „Zainstalowane”. Przyjmuje tylko paczki z podpisem autora.
+Jeśli różni się od tej z wydania, nie uruchamiaj pliku. Nowe wersje TMExplorer pobiera stąd sam i wgrywa je, zanim program się otworzy. Przyjmuje tylko paczki z podpisem autora.
 
-## Zgłoszenia
+## To jest BETA
+
+9.0 to pierwsza wersja dla wszystkich. Programy są sprawdzone, ale na innym komputerze może wyjść błąd, którego jeszcze nie znamy. Rób kopie ważnych plików.
 
 Błąd albo pomysł opisz w zakładce [Issues](https://github.com/GDStudiosTM/tm-suite/issues/new/choose). Podaj program, wersję i to, co się stało. Przed dodaniem zrzutu ekranu zasłoń na nim prywatne rzeczy.
 
@@ -55,4 +57,4 @@ Kod programów jest zamknięty, dlatego nie ma go w tym projekcie. Używać moż
 
 Duża część kodu powstaje z pomocą AI. O tym, co programy robią, decyduje człowiek.
 
-© 2026 GDStudios™. Znak ™ przy nazwach programów i wtyczek mówi, że GDStudios używa ich jako znaków towarowych; nie są to znaki zarejestrowane. Windows i Excel to znaki towarowe Microsoftu.
+© 2026–2027 Good Production Studio™. Znak ™ przy nazwach programów i wtyczek mówi, że Good Production Studio używa ich jako znaków towarowych; nie są to znaki zarejestrowane. Windows i Excel to znaki towarowe Microsoftu.
